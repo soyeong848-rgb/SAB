@@ -1,0 +1,244 @@
+﻿feature,importance
+Term,3337.0
+ApprovalFY,562.0
+SBA_Appv,353.0
+RevLineCr_Y,310.0
+ApprovalDate_year,299.0
+NAICS,286.0
+Zip,270.0
+DisbursementGross,235.0
+DisbursementDate_year,198.0
+GrAppv,180.0
+NoEmp,132.0
+Bank_infrequent_sklearn,115.0
+BankState_CA,104.0
+Bank_BBCN BANK,85.0
+Bank_WELLS FARGO BANK NATL ASSOC,84.0
+RevLineCr_T,81.0
+Bank_BANK OF AMERICA NATL ASSOC,78.0
+FranchiseCode,71.0
+NewExist,66.0
+RevLineCr_N,66.0
+Bank_JPMORGAN CHASE BANK NATL ASSOC,65.0
+BankState_NC,65.0
+Bank_CITIZENS BANK NATL ASSOC,63.0
+RevLineCr_0,63.0
+CreateJob,62.0
+"Bank_SUPERIOR FINANCIAL GROUP, LLC",62.0
+"Bank_BUSINESS LOAN CENTER, LLC",59.0
+BankState_VA,55.0
+Bank_U.S. BANK NATIONAL ASSOCIATION,54.0
+BankState_SD,49.0
+"Bank_PNC BANK, NATIONAL ASSOCIATION",45.0
+RetainedJob,44.0
+BankState_DE,43.0
+"Bank_READYCAP LENDING, LLC",41.0
+UrbanRural,40.0
+LowDoc_N,36.0
+Bank_UMPQUA BANK,35.0
+Bank_BMO HARRIS BK NATL ASSOC,34.0
+Bank_HSBC BK USA NATL ASSOC,33.0
+Bank_BANCO POPULAR NORTH AMERICA,32.0
+State_CA,30.0
+Bank_SANTANDER BANK NATL ASSOC,30.0
+Bank_TRUSTMARK NATIONAL BANK,30.0
+Bank_INNOVATIVE BANK,28.0
+Bank_CAPITAL ONE NATL ASSOC,27.0
+Bank_MOUNTAIN AMERICA FCU,27.0
+BankState_PA,27.0
+Bank_CALIFORNIA BANK & TRUST,26.0
+Bank_MANUFACTURERS & TRADERS TR CO,26.0
+BankState_CT,25.0
+Bank_SUNTRUST BANK,24.0
+BankState_MT,24.0
+Bank_CDC SMALL BUS. FINAN CORP,23.0
+Bank_GE CAP. SMALL BUS. FINAN CORP,23.0
+BankState_OH,23.0
+Bank_COMPASS BANK,22.0
+BankState_MN,22.0
+State_GA,21.0
+BankState_HI,20.0
+State_AR,19.0
+State_FL,19.0
+Bank_BRANCH BK. & TR CO,17.0
+Bank_ZIONS FIRST NATIONAL BANK,17.0
+State_TX,16.0
+BankState_UT,16.0
+BankState_VT,16.0
+Bank_MOUNTAIN W. SMALL BUS. FINAN,15.0
+Bank_REGIONS BANK,15.0
+BankState_OR,15.0
+City_EL PASO,14.0
+Bank_BANK OF AMERICA CALIFORNIA N.A,14.0
+Bank_COMMERCE BANK,14.0
+Bank_FIRST NIAGARA BANK NATL ASSOC,14.0
+Bank_THE HUNTINGTON NATIONAL BANK,14.0
+Bank_WILSHIRE BANK,14.0
+BankState_MD,14.0
+City_infrequent_sklearn,13.0
+State_NV,13.0
+Bank_KEYBANK NATIONAL ASSOCIATION,13.0
+"Bank_TD BANK, NATIONAL ASSOCIATION",13.0
+BankState_KS,13.0
+BankState_TX,13.0
+BankState_WY,13.0
+State_MT,12.0
+State_NM,12.0
+BankState_RI,12.0
+DisbursementDate_month,11.0
+State_MN,11.0
+State_ND,11.0
+State_NY,11.0
+State_VA,11.0
+Bank_EAST WEST BANK,11.0
+LowDoc_Y,11.0
+State_CO,10.0
+BankState_AL,10.0
+ApprovalDate_month,9.0
+State_NJ,8.0
+Bank_ASSOCIATED BANK NATL ASSOC,8.0
+Bank_COMERICA BANK,8.0
+Bank_PACIFIC WESTERN BANK,8.0
+City_OKLAHOMA CITY,7.0
+State_AK,7.0
+BankState_IN,7.0
+BankState_infrequent_sklearn,7.0
+BankState_SC,6.0
+State_WY,5.0
+State_CT,4.0
+State_PA,4.0
+"Bank_CITIBANK, N.A.",4.0
+"Bank_FIRSTMERIT BANK, N.A.",4.0
+BankState_IL,4.0
+State_AZ,3.0
+State_KY,3.0
+State_MS,3.0
+State_OH,3.0
+Bank_FIRST-CITIZENS BK & TR CO,3.0
+BankState_GA,3.0
+BankState_NE,3.0
+City_CHICAGO,2.0
+City_HOUSTON,2.0
+City_LOS ANGELES,2.0
+BankState_IA,2.0
+City_JACKSONVILLE,1.0
+City_SEATTLE,1.0
+State_NC,1.0
+State_TN,1.0
+State_WA,1.0
+Bank_BANK OF THE WEST,1.0
+Bank_LOANS FROM OLD CLOSED LENDERS,1.0
+Bank_UPS CAPITAL BUSINESS CREDIT,1.0
+BankState_AZ,1.0
+BankState_FL,1.0
+BankState_MA,1.0
+BankState_ME,1.0
+BankState_OK,1.0
+LowDoc_0,1.0
+BalanceGross,0.0
+ApprovalDate_quarter,0.0
+DisbursementDate_quarter,0.0
+City_ALBUQUERQUE,0.0
+City_ARLINGTON,0.0
+City_ATLANTA,0.0
+City_AUSTIN,0.0
+City_BOISE,0.0
+City_BROOKLYN,0.0
+City_BUFFALO,0.0
+City_CHARLOTTE,0.0
+City_CINCINNATI,0.0
+City_CLEVELAND,0.0
+City_COLORADO SPRINGS,0.0
+City_COLUMBIA,0.0
+City_COLUMBUS,0.0
+City_DALLAS,0.0
+City_DENVER,0.0
+City_FORT WORTH,0.0
+City_FRESNO,0.0
+City_GLENDALE,0.0
+City_INDIANAPOLIS,0.0
+City_KANSAS CITY,0.0
+City_LAS VEGAS,0.0
+City_LOUISVILLE,0.0
+City_MIAMI,0.0
+City_MINNEAPOLIS,0.0
+City_NEW YORK,0.0
+City_OMAHA,0.0
+City_ORLANDO,0.0
+City_PHILADELPHIA,0.0
+City_PHOENIX,0.0
+City_PITTSBURGH,0.0
+City_PORTLAND,0.0
+City_ROCHESTER,0.0
+City_SACRAMENTO,0.0
+City_SALT LAKE CITY,0.0
+City_SAN ANTONIO,0.0
+City_SAN DIEGO,0.0
+City_SAN FRANCISCO,0.0
+City_SAN JOSE,0.0
+City_SPRINGFIELD,0.0
+City_TUCSON,0.0
+City_WASHINGTON,0.0
+City_WICHITA,0.0
+State_AL,0.0
+State_HI,0.0
+State_IA,0.0
+State_ID,0.0
+State_IL,0.0
+State_IN,0.0
+State_KS,0.0
+State_LA,0.0
+State_MA,0.0
+State_MD,0.0
+State_ME,0.0
+State_MI,0.0
+State_MO,0.0
+State_NE,0.0
+State_NH,0.0
+State_OK,0.0
+State_OR,0.0
+State_RI,0.0
+State_SC,0.0
+State_SD,0.0
+State_UT,0.0
+State_VT,0.0
+State_WI,0.0
+State_WV,0.0
+State_infrequent_sklearn,0.0
+Bank_FIFTH THIRD BANK,0.0
+Bank_FIRST BANK,0.0
+Bank_MUFG UNION BANK NATL ASSOC,0.0
+BankState_AR,0.0
+BankState_CO,0.0
+BankState_DC,0.0
+BankState_ID,0.0
+BankState_KY,0.0
+BankState_LA,0.0
+BankState_MI,0.0
+BankState_MO,0.0
+BankState_MS,0.0
+BankState_ND,0.0
+BankState_NH,0.0
+BankState_NJ,0.0
+BankState_NM,0.0
+BankState_NV,0.0
+BankState_NY,0.0
+BankState_TN,0.0
+BankState_WA,0.0
+BankState_WI,0.0
+RevLineCr_-,0.0
+RevLineCr_.,0.0
+RevLineCr_1,0.0
+RevLineCr_2,0.0
+RevLineCr_3,0.0
+RevLineCr_4,0.0
+RevLineCr_5,0.0
+RevLineCr_A,0.0
+RevLineCr_Q,0.0
+RevLineCr_R,0.0
+RevLineCr_`,0.0
+LowDoc_1,0.0
+LowDoc_A,0.0
+LowDoc_C,0.0
+LowDoc_R,0.0
+LowDoc_S,0.0
